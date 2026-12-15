@@ -34,12 +34,12 @@ jobs:
 
   cuda-compile:
     name: ubuntu-latest (real CUDA toolkit, compile-only)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04  # CUDA 12.4 has no packages for 24.04
     steps:
       - uses: actions/checkout@v4
 
       - name: Install CUDA Toolkit
-        uses: Jimver/cuda-toolkit@v0.2.16
+        uses: Jimver/cuda-toolkit@v0.2.36
         id: cuda-toolkit
         with:
           cuda: "12.4.1"

@@ -1,9 +1,11 @@
 // Runs every CUDA kernel and compares it against the CPU reference (src/reference). Built
 // against real CUDA when available, otherwise against the CPU shim (-DCUTC_CUDA_SHIM=ON), in
 // which case the very same .cu sources execute on the host with emulated threads.
+#include <array>
 #include <cmath>
 #include <cstring>
 #include <random>
+#include <vector>
 
 #include <cuda_runtime.h>
 

@@ -33,6 +33,7 @@
 #define __shared__ static  // one instance for the whole running block (blocks run sequentially)
 #if defined(_MSC_VER)
 #define __align__(n) __declspec(align(n))
+#define __restrict__ __restrict  // MSVC spells it differently
 #else
 #define __align__(n) __attribute__((aligned(n)))
 #endif
